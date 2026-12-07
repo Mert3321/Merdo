@@ -1,0 +1,517 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nokta Stüdyo — Girişimler ve KOBİ’ler İçin Dijital Ürün ve Web Stüdyosu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9479b3464c0c1340===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4D3E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3EBE1',
+        'on-primary-container': '#002117',
+        'secondary': '#7F5600',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEEDA',
+        'on-secondary-container': '#281800',
+        'accent': '#C28B28',
+        'on-accent': '#191C1B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'background': '#F7F9F7',
+        'on-background': '#191C1B',
+        'surface': '#F7F9F7',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F3F0',
+        'surface-container': '#E9EDE9',
+        'surface-container-high': '#E2E6E2',
+        'on-surface': '#191C1B',
+        'on-surface-variant': '#404945',
+        'outline': '#707974',
+        'outline-variant': '#C0C9C3',
+        'inverse-surface': '#151D1A',
+        'inverse-on-surface': '#F0F1EE',
+        'inverse-primary': '#9ED1BD',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Global Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-6">
+        <!-- Brand Mark -->
+        <a href="#top" class="inline-flex items-center gap-2.5 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <span class="w-8 h-8 rounded-md bg-primary text-on-primary inline-flex items-center justify-center font-display text-title-md" aria-hidden="true">N.</span>
+          <span class="font-display text-title-lg text-on-surface" data-design-text-token="title-lg">Nokta Stüdyo</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Ana menü" class="hidden md:flex items-center gap-8">
+          <a href="#hizmetler" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-2">
+            <span data-design-text-token="label-lg">Hizmetler</span>
+          </a>
+          <a href="#isler" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-2">
+            <span data-design-text-token="label-lg">İşler</span>
+          </a>
+          <a href="#hakkimizda" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-2">
+            <span data-design-text-token="label-lg">Hakkımızda</span>
+          </a>
+          <a href="#blog" class="font-headline text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm py-2">
+            <span data-design-text-token="label-lg">Blog</span>
+          </a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="#teklif-al" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 rounded-full bg-primary text-on-primary font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+            <span data-design-text-token="label-lg">Teklif Al</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menüyü aç" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-20 bottom-0 z-50 bg-surface border-t border-outline-variant p-6 flex flex-col justify-between overflow-y-auto">
+        <nav aria-label="Mobil menü" class="flex flex-col gap-2">
+          <a href="#hizmetler" class="mobile-nav-link min-h-[44px] px-4 py-3 rounded-md font-headline text-title-lg text-on-surface hover:bg-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="title-lg">Hizmetler</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#isler" class="mobile-nav-link min-h-[44px] px-4 py-3 rounded-md font-headline text-title-lg text-on-surface hover:bg-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="title-lg">İşler</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#hakkimizda" class="mobile-nav-link min-h-[44px] px-4 py-3 rounded-md font-headline text-title-lg text-on-surface hover:bg-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="title-lg">Hakkımızda</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#blog" class="mobile-nav-link min-h-[44px] px-4 py-3 rounded-md font-headline text-title-lg text-on-surface hover:bg-surface-container-low flex items-center justify-between">
+            <span data-design-text-token="title-lg">Blog</span>
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+
+        <div class="pt-6 border-t border-outline-variant flex flex-col gap-4">
+          <a href="#teklif-al" class="mobile-nav-link inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-full bg-primary text-on-primary font-headline text-label-lg">
+            <span data-design-text-token="label-lg">Ücretsiz Teklif Al</span>
+          </a>
+          <p class="font-body text-body-sm text-on-surface-variant text-center">merhaba@noktastudyo.com</p>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section (Split Editorial Hero) -->
+      <section class="max-w-7xl mx-auto px-4 md:px-6 pt-12 pb-16 md:pt-20 md:pb-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Value Proposition -->
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2.5 self-start px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Yeni dönem proje alımı açık" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">2026 Q1 proje takvimi açık • Net kapsam, sabit teslim</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">Girişimler ve KOBİ’ler için ölçülebilir dijital ürünler.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">Karmaşık ajans fiyatlandırmaları ve belirsiz teslim süreleri olmadan; kullanıcı araştırmasından Next.js canlıya alımına kadar uçtan uca ürün, web ve marka sistemleri kuruyoruz.</p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#teklif-al" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-7 py-3.5 rounded-full bg-primary text-on-primary font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span data-design-text-token="label-lg">Projeni Başlat</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#isler" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span data-design-text-token="label-lg">Vaka Analizlerini Gör</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Editorial Visual & Outcome Strip -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <div class="rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyVcMMa5OPlyNeRzfds6pROwXG8BFDYjfFN7gz3iVpQm7tZAPPQOJXTdL65tTzTlbI6UNZNYrOEbUQrj1TiiC47dByFSWzSW_rICZbhddo_L1KGSbTAY-G2vrCKuJTFaLy1Uj4tnIKROeipe8CtkFUOncb9A9kZnCxIoZ4KjChQIlx2bVWhL9ggfz-oucWJ842lfm6l9Zo-sd83kMZxm1STsSf7IBOh9fU1AjsbrJXfHi1uuv00HsDte8JUjB4" alt="Nokta Stüdyo tarafından tasarlanan B2B analitik arayüzü ve ürün vitrini" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="a8c19607e5a539cb===../../images/hero_studio_product.jpg">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-1">
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-primary tabular-nums">4–6 Hafta</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Ortalama teslim</span>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-1">
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-primary tabular-nums">+%38</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Dönüşüm artışı</span>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-4 flex flex-col gap-1">
+                <span data-design-text-token="title-lg" class="font-display text-title-lg text-primary tabular-nums">34+</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Canlı ürün</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Case Studies (Asymmetric 1+2 Grid) -->
+      <section id="isler" class="bg-surface-container-low border-y border-outline-variant py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Seçilmiş Vaka Analizleri</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Sadece ekran görüntüsü değil; müşterilerimizin gelir, hız ve aktivasyon metriklerini nasıl iyileştirdiğimizi inceliyoruz.</p>
+            </div>
+            <a href="#isler" class="inline-flex items-center gap-1.5 min-h-[44px] font-headline text-label-lg text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm self-start md:self-auto">
+              <span data-design-text-token="label-lg">Tüm İşleri İncele</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- 1+2 Asymmetric Case Study Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Lead Wide Card (12 cols, split horizontally on desktop) -->
+            <a href="#vaka-kargopulse" data-component-id="card-featured-wide" data-component-type="card" data-component-variant="interactive" class="lg:col-span-12 group bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low">
+              <div class="lg:col-span-7 aspect-[3/2] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEiZkEoN5gtWYD661DWe4innd7GpgatIoEEcDsfEiiUyTxQJxWOttnS1b4MwV0EvLs-Cwtg4SM1zF_1P-TI7aNyGrJvfdCWZodu3zDLfTPzUNNKelubCCApzwo0T2n7FJ0OJ9ziQPrTPBqE1hIQIQdLPrUhPRWdOy1md8iX7Zed9If-PywdOzsde1kSlWj7XOsayDdKGidjeDKDHxJDbtfidVQacMBii2s5jwBaODlEJJfHkEbU6E0uhk" alt="KargoPulse B2B lojistik SaaS arayüzü vaka analizi" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="6abfd53d5b00e14c===../../images/case_kargopulse.jpg">
+              </div>
+              <div class="lg:col-span-5 p-6 md:p-8 flex flex-col justify-between gap-6">
+                <div class="flex flex-col gap-4">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Lojistik SaaS • UI/UX &amp; Web</span>
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">+%38 Aktivasyon</span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface group-hover:text-primary transition-colors duration-state-change">KargoPulse Filo Yönetim Paneli</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Karmaşık 9 adımlı kurulum akışı 3 adımlı rehberli deneyime dönüştürüldü; KOBİ filo yöneticilerinin ilk hafta aktif kullanım oranı %38 yükseldi.</p>
+                </div>
+                <div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary">Vaka Analizini İncele</span>
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Card 2 (6 cols) -->
+            <a href="#vaka-finanskolay" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 h-full group bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low">
+              <div class="aspect-[3/2] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDH45fBnphIywENTG3k7Ytg1a0ILDTd6s1NEzV3-AxKW7bAw-kQqnhVlWWwAxGXA1YFcL2lSy7VTLpNzDQkSP3MUlAOdy0yQYZFcz4RB7SG05_eN0MctXOmSjYf2qshttdYF1vrfAhuiFsCiX6GtTL4IKFaQqJbVbZU7XKZiCGyHN3CXGmmBlKsGgpaaY3DDLTdV68bPJnMtiK8U_Wb945HafiPq9XXP-Vlco_BI4_MTMsFy5LE2HeGuWCi" alt="FinansKolay KOBİ nakit akışı web platformu" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="8261fdbe443ec19f===../../images/case_finanskolay.jpg">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-5">
+                <div class="flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Fintech • Web Geliştirme</span>
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">-%29 Form Terki</span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary transition-colors duration-state-change">FinansKolay KOBİ Başvuru Platformu</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Next.js ile yeniden kurgulanan çok adımlı kredi ön değerlendirme akışı sayesinde mobil başvuru tamamlama süresi yarıya indi.</p>
+                </div>
+                <div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary">Vaka Analizini İncele</span>
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Card 3 (6 cols) -->
+            <a href="#vaka-zeytinatolyem" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="lg:col-span-6 h-full group bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low">
+              <div class="aspect-[3/2] w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqmX4TcpC3Hk3cCOnrIqG79jRuphGCRi_w2QbdsEdEhW-iX_EPpNrJfPbiQNCja8o96w0cA3XiqQsTKM9exw0Kd61D4pVjsZSb1gRlYrSFAkwOZnHemZZe-kOf3FZqebWtt3rSCUmvn9Un64IxfL8-IhYKQDlkjXPuKXLGFfintf-Csz8yYCpgQflQO5eoeyaVlvpNy-eZeKJn6nnJZT1T1iauo6Ogk1GxotKZTDG1AIlChNhZdzKmtTCsdt0" alt="Zeytin Atölyem marka kimliği ve e-ticaret tasarım sistemi" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-[1.02]" data-stitch-original-src="cdc31a640ec9cd3d===../../images/case_zeytinatolyem.jpg">
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-5">
+                <div class="flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">E-Ticaret • Marka Kimliği</span>
+                    <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm tabular-nums">
+                      <span data-design-text-token="label-sm">+%54 Organik Sepet</span>
+                    </span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface group-hover:text-primary transition-colors duration-state-change">Zeytin Atölyem Marka &amp; Mağaza Yenileme</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Kurumsal kimlik, ambalaj dili ve hızlı mobil vitrin tek tasarım sisteminde birleştirildi; ilk çeyrekte organik sepet ortalaması %54 arttı.</p>
+                </div>
+                <div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="label-lg" class="font-headline text-label-lg text-primary">Vaka Analizini İncele</span>
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Summary (Asymmetric Editorial Split) -->
+      <section id="hizmetler" class="max-w-7xl mx-auto px-4 md:px-6 py-16 md:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-4 flex flex-col gap-5">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Şeffaf Kapsamlı 3 Ana Hizmet</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Her projeye sabit teslimat kalemleri ve haftalık sprint takvimiyle başlıyoruz. Sürpriz ek bütçe yok.</p>
+            <div class="pt-2">
+              <a href="#hizmetler-detay" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface">
+                <span data-design-text-token="label-lg">Tüm Hizmet Paketleri</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-5">
+            <!-- Service 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="flex flex-col gap-2 max-w-xl">
+                <div class="flex flex-wrap items-center gap-3">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">UI/UX Tasarım &amp; Prototipleme</h3>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">3–5 Hafta</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Kullanıcı görüşmeleri, tıklanabilir Figma prototipleri ve geliştiriciye sıfır sürtünmeyle aktarılan tasarım sistemleri.</p>
+              </div>
+              <a href="#hizmet-uiux" class="inline-flex items-center gap-1.5 min-h-[44px] shrink-0 font-headline text-label-lg text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                <span data-design-text-token="label-lg">Kapsamı İncele</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="flex flex-col gap-2 max-w-xl">
+                <div class="flex flex-wrap items-center gap-3">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Modern Web Geliştirme</h3>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">4–8 Hafta</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Next.js, TypeScript ve Tailwind CSS ile 95+ Lighthouse performanslı, WCAG AA erişilebilir ve SEO uyumlu web platformları.</p>
+              </div>
+              <a href="#hizmet-web" class="inline-flex items-center gap-1.5 min-h-[44px] shrink-0 font-headline text-label-lg text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                <span data-design-text-token="label-lg">Kapsamı İncele</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div class="flex flex-col gap-2 max-w-xl">
+                <div class="flex flex-wrap items-center gap-3">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Marka Kimliği &amp; Tasarım Sistemleri</h3>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">3–4 Hafta</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Logo, renk ve tipografi kurallarından dijital bileşen kütüphanesine kadar ölçeklenebilir kurumsal kimlik rehberi.</p>
+              </div>
+              <a href="#hizmet-marka" class="inline-flex items-center gap-1.5 min-h-[44px] shrink-0 font-headline text-label-lg text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+                <span data-design-text-token="label-lg">Kapsamı İncele</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Client Testimonials (Social Proof) -->
+      <section id="hakkimizda" class="bg-surface-container-low border-t border-outline-variant py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 flex flex-col gap-10">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Karar Vericiler Ne Diyor?</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Birlikte çalıştığımız girişim kurucuları ve KOBİ yöneticilerinin süreç hakkındaki doğrudan geri bildirimleri.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-6 shadow-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“İlk görüşmede verdikleri 5 haftalık takvime gününe kadar uydular. Yeni kurulum akışımız sayesinde satış ekibimizin demo yükü ciddi oranda azaldı.”</p>
+              <footer class="pt-4 border-t border-outline-variant flex flex-col gap-0.5">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Mert Karahan</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kurucu Ortak, KargoPulse</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-6 shadow-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“Daha önceki ajanslarda yaşadığımız belirsiz ek faturalarla hiç karşılaşmadık. Hem tasarım hem Next.js geliştirme tek elden sorunsuz ilerledi.”</p>
+              <footer class="pt-4 border-t border-outline-variant flex flex-col gap-0.5">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Selin Aydın</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Pazarlama Müdürü, FinansKolay</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-6 shadow-sm">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">“Marka kimliğimizi yenilerken sadece estetiğe değil, mobildeki dönüşüm hızına odaklanmaları e-ticaret ciromuza doğrudan yansıdı.”</p>
+              <footer class="pt-4 border-t border-outline-variant flex flex-col gap-0.5">
+                <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface">Emre Demirtaş</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Genel Müdür, Zeytin Atölyem</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Conversion CTA Band -->
+      <section id="teklif-al" class="max-w-7xl mx-auto px-4 md:px-6 py-16 md:py-20">
+        <div class="bg-primary text-on-primary rounded-xl p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">Yeni ürününüz veya yenileme projeniz için net bir yol haritası çıkaralım.</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary-container text-pretty">İhtiyacınızı 2 dakikada paylaşın; 24 saat içinde sabit takvim ve şeffaf bütçe aralığıyla dönüş yapalım.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 shrink-0">
+            <a href="#teklif-formu" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-7 py-3.5 rounded-full bg-surface-container-lowest text-on-surface font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary focus-visible:ring-offset-2 focus-visible:ring-offset-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_today</span>
+              <span data-design-text-token="label-lg">Keşif Görüşmesi Planla</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-12">
+      <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="inline-flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-md bg-primary text-on-primary inline-flex items-center justify-center font-display text-title-md" aria-hidden="true">N.</span>
+            <span class="font-display text-title-lg text-on-surface">Nokta Stüdyo</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-sm">Girişimler ve KOBİ’ler için sonuç odaklı UI/UX tasarım, marka kimliği ve modern web geliştirme stüdyosu.</p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 class="font-headline text-label-lg text-on-surface">Hizmetler</h3>
+          <a href="#hizmet-uiux" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">UI/UX Tasarım</a>
+          <a href="#hizmet-web" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">Web Geliştirme</a>
+          <a href="#hizmet-marka" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">Marka Kimliği</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-2.5">
+          <h3 class="font-headline text-label-lg text-on-surface">Stüdyo</h3>
+          <a href="#isler" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">İşler &amp; Vaka Analizleri</a>
+          <a href="#hakkimizda" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">Hakkımızda</a>
+          <a href="#blog" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">Blog &amp; İçgörüler</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2.5">
+          <h3 class="font-headline text-label-lg text-on-surface">İletişim</h3>
+          <a href="mailto:merhaba@noktastudyo.com" class="font-body text-body-sm text-on-surface-variant hover:text-primary py-1">merhaba@noktastudyo.com</a>
+          <p class="font-body text-body-sm text-on-surface-variant">Kadıköy, İstanbul</p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 md:px-6 mt-10 pt-6 border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-on-surface-variant">© 2026 Nokta Stüdyo. Tüm hakları saklıdır.</p>
+        <p class="font-label text-label-sm text-on-surface-variant">WCAG 2.1 AA Erişilebilirlik Standardı</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      var icon = document.getElementById('mobile-menu-icon');
+      var links = document.querySelectorAll('.mobile-nav-link');
+
+      if (!toggle || !menu) return;
+
+      function setOpen(isOpen) {
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        toggle.setAttribute('aria-label', isOpen ? 'Menüyü kapat' : 'Menüyü aç');
+        icon.textContent = isOpen ? 'close' : 'menu';
+        if (isOpen) {
+          menu.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+        } else {
+          menu.classList.add('hidden');
+          document.body.classList.remove('overflow-hidden');
+        }
+      }
+
+      toggle.addEventListener('click', function () {
+        var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+        setOpen(!isOpen);
+      });
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          setOpen(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

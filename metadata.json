@@ -1,0 +1,6 @@
+{
+  "name": "Nokta Stüdyo",
+  "description": "Girişimler ve KOBİ’ler için ölçülebilir dijital ürünler, UI/UX tasarım, modern web geliştirme ve marka sistemleri stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
